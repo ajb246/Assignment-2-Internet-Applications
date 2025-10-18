@@ -1,0 +1,15 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: auto;
+}
+
+input, button {
+    padding: 7px;
+    font-size: 20px;
+}
+
+p {
+    font-weight: lighter;
+    margin: auto;
+}
